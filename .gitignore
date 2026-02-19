@@ -1,0 +1,45 @@
+# ========================
+# GLOBAL
+# ========================
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+
+# ========================
+# DJANGO (Backend)
+# ========================
+backend/__pycache__/
+backend/*.py[cod]
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+backend/.env
+backend/venv/
+backend/env/
+
+# ========================
+# PYTHON
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ========================
+# NEXT.JS (Frontend)
+# ========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+
+# ========================
+# CREDENTIAL FILES
+# ========================
+backend/google-service-account.json
